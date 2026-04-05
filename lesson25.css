@@ -1,0 +1,39 @@
+div {
+    height: 700px;
+    /* width: 600px; */
+    background-color: lightblue;
+    border: 10px solid;
+    display: flex;
+    /* gap: 10px; */
+    /* justify-content: center; */
+
+    /* flex-direction: column; */
+     flex-direction: row-reverse;
+
+
+    /* justify-content: center;
+
+    align-items: center; */
+
+    /* justify-content: space-between; */
+
+    /* justify-content: space-around; */
+
+    /* justify-content: space-evenly; */
+    /* flex-wrap: wrap; */
+
+    /* align-content: center; */
+
+    /* align-content: space-between; */
+     
+    /* align-items: center; */
+    
+    /* flex-wrap: wrap-reverse; */
+}
+p {
+    border: 3px solid;
+    padding: 10px 20px;
+    background-color: lightsalmon;
+    height: 50px;
+    width: 50px;
+}
